@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Squishy – Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pink:#ff8fc7; --pink-deep:#e8509a; --lilac:#b9a3f5; --mint:#8fe6bf; --sky:#bfe3ff;
+    --ink:#3d2b4f; --muted:#7a6a8a; --card:#ffffff; --bg1:#fff0f7; --bg2:#f1ecff;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    font-family:"Nunito",system-ui,-apple-system,sans-serif; color:var(--ink); line-height:1.6;
+    background:linear-gradient(170deg,var(--bg1) 0%,var(--bg2) 55%,#eafaf3 100%); min-height:100vh;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:40px 20px 60px}
+  header{text-align:center;padding:10px 0 24px}
+  .logo{width:132px;height:132px;display:block;margin:0 auto 10px;animation:squish 3.2s ease-in-out infinite;transform-origin:50% 90%}
+  @keyframes squish{0%,100%{transform:scale(1,1)}45%{transform:scale(1.06,.93)}55%{transform:scale(.97,1.04)}}
+  @media (prefers-reduced-motion:reduce){.logo{animation:none}}
+  h1{font-family:"Fredoka",sans-serif;font-weight:700;font-size:44px;margin:0;letter-spacing:.3px}
+  .tag{color:var(--muted);font-size:18px;margin:6px 0 0}
+  .brand{display:inline-block;margin-top:14px;font-size:13px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--pink-deep);background:#fff;padding:5px 14px;border-radius:999px}
+  nav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 0 28px}
+  nav a{font-family:"Fredoka",sans-serif;font-weight:600;text-decoration:none;color:var(--ink);background:#ffffffcc;padding:8px 18px;border-radius:999px;border:2px solid #fff}
+  nav a:hover{border-color:var(--pink)}
+  section{background:var(--card);border-radius:28px;padding:28px 28px 22px;margin:0 0 22px;box-shadow:0 10px 30px -18px #8a5fb0}
+  h2{font-family:"Fredoka",sans-serif;font-weight:600;font-size:26px;margin:0 0 12px;display:flex;align-items:center;gap:10px}
+  h2 .dot{width:14px;height:14px;border-radius:50%;flex:none}
+  h3{font-size:17px;margin:18px 0 4px}
+  p{margin:0 0 12px}
+  .contact{text-align:center}
+  .email{display:inline-block;font-family:"Fredoka",sans-serif;font-weight:600;font-size:22px;color:#fff;text-decoration:none;
+    background:linear-gradient(90deg,var(--pink),var(--lilac));padding:14px 28px;border-radius:999px;margin:6px 0 10px;word-break:break-all}
+  .plain{font-size:15px;color:var(--muted)}
+  .copy{font:inherit;font-weight:700;font-size:14px;border:2px solid var(--lilac);background:#fff;color:var(--ink);border-radius:999px;padding:6px 16px;cursor:pointer;margin-left:6px}
+  details{border-top:2px dashed #f0e6f7;padding:12px 2px}
+  details:first-of-type{border-top:none}
+  summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-family:"Fredoka",sans-serif;font-size:22px;line-height:1;color:var(--pink-deep);transition:transform .2s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{margin:8px 0 2px;color:#4f4060}
+  ul{margin:0 0 12px;padding-left:22px}
+  li{margin:4px 0}
+  .note{background:#f6f2ff;border-radius:18px;padding:14px 18px;font-size:15px}
+  footer{text-align:center;color:var(--muted);font-size:14px;margin-top:30px}
+  @media (max-width:520px){h1{font-size:36px}section{padding:22px 20px 16px}.email{font-size:18px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <svg class="logo" viewBox="0 0 140 140" aria-hidden="true">
+      <defs>
+        <radialGradient id="b" cx="40%" cy="35%" r="70%">
+          <stop offset="0" stop-color="#ffe3f1"/><stop offset=".55" stop-color="#ff9fcf"/><stop offset="1" stop-color="#e8509a"/>
+        </radialGradient>
+      </defs>
+      <ellipse cx="70" cy="128" rx="44" ry="7" fill="#d9c7ee" opacity=".7"/>
+      <ellipse cx="42" cy="34" rx="15" ry="24" fill="url(#b)" transform="rotate(-14 42 34)"/>
+      <ellipse cx="98" cy="34" rx="15" ry="24" fill="url(#b)" transform="rotate(14 98 34)"/>
+      <ellipse cx="42" cy="36" rx="7" ry="14" fill="#ffd2e8" transform="rotate(-14 42 36)"/>
+      <ellipse cx="98" cy="36" rx="7" ry="14" fill="#ffd2e8" transform="rotate(14 98 36)"/>
+      <path d="M70 40c32 0 52 22 52 50 0 22-16 34-52 34S18 112 18 90c0-28 20-50 52-50z" fill="url(#b)"/>
+      <ellipse cx="50" cy="60" rx="12" ry="7" fill="#fff" opacity=".55" transform="rotate(-25 50 60)"/>
+      <circle cx="54" cy="88" r="6" fill="#3d2b4f"/><circle cx="86" cy="88" r="6" fill="#3d2b4f"/>
+      <circle cx="56" cy="86" r="2" fill="#fff"/><circle cx="88" cy="86" r="2" fill="#fff"/>
+      <path d="M63 99q7 6 14 0" stroke="#3d2b4f" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="42" cy="100" rx="8" ry="5" fill="#ff6fae" opacity=".55"/>
+      <ellipse cx="98" cy="100" rx="8" ry="5" fill="#ff6fae" opacity=".55"/>
+    </svg>
+    <h1>My Squishy</h1>
+    <p class="tag">Help &amp; support</p>
+    <span class="brand">Notey Games</span>
+  </header>
+
+  <nav>
+    <a href="#contact">Contact</a>
+    <a href="#faq">FAQ</a>
+    <a href="#safety">Safety</a>
+    <a href="#privacy">Privacy Policy</a>
+  </nav>
+
+  <section id="contact" class="contact">
+    <h2 style="justify-content:center"><span class="dot" style="background:var(--pink)"></span>Need help?</h2>
+    <p>Found a bug, have an idea, or need to report something? Send us an email and we'll get back to you as soon as we can.</p>
+    <a class="email" href="mailto:noteyappil@gmail.com?subject=My%20Squishy%20support">noteyappil@gmail.com</a>
+    <p class="plain">Email: noteyappil@gmail.com <button class="copy" type="button" id="copyBtn">Copy</button></p>
+    <p class="plain">Please tell us your device model, your iOS version and what happened. A screenshot helps a lot!</p>
+  </section>
+
+  <section id="faq">
+    <h2><span class="dot" style="background:var(--lilac)"></span>Frequently asked questions</h2>
+
+    <details>
+      <summary>How do I take care of my squishy?</summary>
+      <p>Your squishy has four needs: food, cleanliness, energy and joy. Feed it in the kitchen, give it a bubble bath in the bathroom, turn off the light in the bedroom so it can sleep, and play with it in the living room. Tap the rings at the top of the screen to jump to the right room.</p>
+    </details>
+    <details>
+      <summary>How do I get more coins?</summary>
+      <p>Play the mini games, collect your daily gift, spin the Lucky Wheel once a day and level up. Every game earns coins, and a new record gives you a bonus.</p>
+    </details>
+    <details>
+      <summary>Why can't I play a game?</summary>
+      <p>Each game uses a little energy. If your squishy is tired or asleep, put it to bed in the bedroom and turn the light back on when it wakes up.</p>
+    </details>
+    <details>
+      <summary>How do surprise bags work?</summary>
+      <p>Each bag contains a random squishy. Some are Common and some are Rare, Epic or Legendary. If you get one you already have, keep it as a double and use it for trades.</p>
+    </details>
+    <details>
+      <summary>How do I trade with friends?</summary>
+      <p>Go to the Trade tab and choose "With Friends". Pick a username, then add your friend by their username. Choose what you want to give and what you'd like to get, and send the offer. Your friend can accept it or say no thanks.</p>
+    </details>
+    <details>
+      <summary>Trading or the leaderboard isn't working</summary>
+      <p>Online features use Apple iCloud. Make sure you're signed in to iCloud in your iPhone or iPad Settings and that you're connected to the internet, then try again.</p>
+    </details>
+    <details>
+      <summary>Is My Squishy free? Are there ads?</summary>
+      <p>My Squishy has no ads and no in-app purchases. All coins are earned by playing.</p>
+    </details>
+    <details>
+      <summary>Will I lose my squishies if I delete the app?</summary>
+      <p>Your squishies, coins and progress are saved on your device. Deleting the app removes them, so please don't delete it if you want to keep your collection.</p>
+    </details>
+    <details>
+      <summary>How do I delete my username?</summary>
+      <p>Open the Leaderboard, tap "My account" and choose "Delete username &amp; data". This removes your username, leaderboard scores and the collection your friends can see from the cloud. The squishies and coins on your device stay.</p>
+    </details>
+  </section>
+
+  <section id="safety">
+    <h2><span class="dot" style="background:var(--mint)"></span>Safety for kids</h2>
+    <ul>
+      <li>Players only choose a username. No real names, phone numbers or email addresses are needed.</li>
+      <li>Usernames are checked, and names with bad words or phone numbers aren't allowed.</li>
+      <li>There is no chat. Friends can only send trade offers.</li>
+      <li>Players can block any user and report usernames from the friends list, trade offers and the leaderboard.</li>
+    </ul>
+    <p class="note">Parents: if you see something that worries you, email us at noteyappil@gmail.com with the username, and we'll look into it.</p>
+  </section>
+
+  <section id="privacy">
+    <h2><span class="dot" style="background:var(--sky)"></span>Privacy Policy</h2>
+    <p class="plain">Last updated: November 22, 2026</p>
+    <p>My Squishy is made by Notey Games. We care about your privacy, especially because many of our players are kids. This policy explains what the app stores and why.</p>
+
+    <h3>What stays on your device</h3>
+    <p>Your squishy's name, your collection, coins, levels, room decorations and settings are saved only on your device.</p>
+
+    <h3>What is stored online (only if you choose a username)</h3>
+    <ul>
+      <li>The username you choose</li>
+      <li>Your best scores in each game, for the leaderboard</li>
+      <li>Your squishy collection, so friends can choose what to trade with you</li>
+      <li>Trade offers you send and receive, and your friends and blocked users</li>
+    </ul>
+    <p>This information is stored with Apple iCloud (CloudKit). We do not ask for or store real names, email addresses, phone numbers, photos, contacts or location.</p>
+
+    <h3>What we don't do</h3>
+    <ul>
+      <li>No ads and no in-app purchases</li>
+      <li>No analytics or tracking tools</li>
+      <li>We never sell or share your information with anyone</li>
+    </ul>
+
+    <h3>Deleting your data</h3>
+    <p>You can delete your username and online data at any time from Leaderboard &gt; My account &gt; Delete username &amp; data. You can also email us and we'll delete it for you.</p>
+
+    <h3>Children</h3>
+    <p>We collect only the minimum needed for leaderboards and trading, and never ask for personal information. Parents can contact us at any time to ask about or delete their child's data.</p>
+
+    <h3>Changes</h3>
+    <p>If we change this policy, we'll update it on this page and change the date above.</p>
+
+    <h3>Contact</h3>
+    <p>Questions? Email noteyappil@gmail.com</p>
+  </section>
+
+  <footer>© 2026 Notey Games · My Squishy</footer>
+</div>
+<script>
+  document.getElementById('copyBtn').addEventListener('click', async function(){
+    var btn = this;
+    try { await navigator.clipboard.writeText('noteyappil@gmail.com'); btn.textContent = 'Copied!'; }
+    catch(e){ btn.textContent = 'Select the email above'; }
+    setTimeout(function(){ btn.textContent = 'Copy'; }, 1800);
+  });
+</script>
+</body>
+</html>
